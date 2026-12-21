@@ -1,0 +1,24 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The data in this repository -- everything under 04_数据/ (the processed
+HYDRUS-2D simulation libraries, summaries and QC report) -- are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share (copy and redistribute the material in any medium or
+format) and adapt (remix, transform, and build upon the material) for any
+purpose, including commercially, provided that you give appropriate credit,
+provide a link to the license, and indicate if changes were made.  You may do
+so in any reasonable manner, but not in any way that suggests the licensor
+endorses you or your use.
+
+Suggested attribution: "Zhenhong Liu, HPR study (Artificial Intelligence in
+Agriculture, 2026), data released under CC BY 4.0."
+
+Note: third-party components (the upstream host-forecaster repositories, the
+ChannelTokenFormer code, and HYDRUS-2D) are NOT covered by this licence and are
+not redistributed here; see docs/THIRD_PARTY.md.  The Wuyuan and Hangjinqi
+field observations and the archived model outputs/figure source data are not
+part of this repository.

@@ -1,0 +1,7 @@
+# Tested environment (manuscript): Python 3.11, PyTorch 2.15.0 with CUDA 13.2,
+# one NVIDIA Quadro RTX 6000.  CPU runs are possible but slow.
+torch==2.15.0
+numpy>=1.26
+pandas>=2.0
+scipy>=1.10
+openpyxl>=3.1   # pandas.read_excel for the field-data loaders

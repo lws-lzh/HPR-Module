@@ -1,0 +1,301 @@
+{
+  "source_root": "I:\\SCIwork\\HYDRUS",
+  "output_npz": "I:\\temp\\hydrus_multidepth_daily.npz",
+  "output_npz_bytes": 2901796,
+  "elapsed_sec": 25.12,
+  "counts": {
+    "expected_uids": 1325,
+    "extracted_uids": 1325,
+    "failed_uids": 0,
+    "split_counts": {
+      "extrap": 194,
+      "test": 170,
+      "train": 791,
+      "val": 170
+    },
+    "meshtria_identical_to_sample000": 1325,
+    "meshtria_diff_bytes_coords_verified": 0
+  },
+  "arrays": {
+    "theta_daily": {
+      "shape": [
+        1325,
+        73,
+        9
+      ],
+      "dtype": "float32"
+    },
+    "depths_cm": {
+      "shape": [
+        9
+      ],
+      "dtype": "float32"
+    },
+    "node_ids": {
+      "shape": [
+        9
+      ],
+      "dtype": "int32"
+    },
+    "prec_daily": {
+      "shape": [
+        1325,
+        73
+      ],
+      "dtype": "float32"
+    },
+    "static_vg": {
+      "shape": [
+        1325,
+        4,
+        6
+      ],
+      "dtype": "float32"
+    },
+    "uid_names": {
+      "shape": [
+        1325
+      ],
+      "dtype": "<U27"
+    },
+    "splits": {
+      "shape": [
+        1325
+      ],
+      "dtype": "<U6"
+    }
+  },
+  "static_vg_layout": {
+    "materials": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "params": [
+      "thr",
+      "ths",
+      "Alfa",
+      "n",
+      "Ks",
+      "l"
+    ]
+  },
+  "sample_000_verification": {
+    "uid": "lhs_200samples/sample_000",
+    "meshtria_passed": true,
+    "max_x_err": 0.0,
+    "max_z_err": 3.814697265625e-06,
+    "max_h0_err": 0.0,
+    "node_checks": [
+      {
+        "depth_cm": 5.0,
+        "node_id": 798,
+        "x": 0.0,
+        "z": -5.0,
+        "h_t0": -145.0,
+        "expected_h_t0": -145.0
+      },
+      {
+        "depth_cm": 10.0,
+        "node_id": 31,
+        "x": 0.0,
+        "z": -10.000000953674316,
+        "h_t0": -140.0,
+        "expected_h_t0": -140.0
+      },
+      {
+        "depth_cm": 20.0,
+        "node_id": 8,
+        "x": 0.0,
+        "z": -20.0,
+        "h_t0": -130.0,
+        "expected_h_t0": -130.0
+      },
+      {
+        "depth_cm": 30.0,
+        "node_id": 30,
+        "x": 0.0,
+        "z": -29.999998092651367,
+        "h_t0": -120.0,
+        "expected_h_t0": -120.0
+      },
+      {
+        "depth_cm": 40.0,
+        "node_id": 9,
+        "x": 0.0,
+        "z": -40.0,
+        "h_t0": -110.0,
+        "expected_h_t0": -110.0
+      },
+      {
+        "depth_cm": 50.0,
+        "node_id": 29,
+        "x": 0.0,
+        "z": -49.999996185302734,
+        "h_t0": -100.0,
+        "expected_h_t0": -100.0
+      },
+      {
+        "depth_cm": 60.0,
+        "node_id": 10,
+        "x": 0.0,
+        "z": -59.999996185302734,
+        "h_t0": -90.0,
+        "expected_h_t0": -90.0
+      },
+      {
+        "depth_cm": 80.0,
+        "node_id": 11,
+        "x": 0.0,
+        "z": -80.0,
+        "h_t0": -70.0,
+        "expected_h_t0": -70.0
+      },
+      {
+        "depth_cm": 100.0,
+        "node_id": 12,
+        "x": 0.0,
+        "z": -100.0,
+        "h_t0": -50.0,
+        "expected_h_t0": -50.0
+      }
+    ],
+    "theta_csv_match_passed": true,
+    "theta_csv_max_abs_diff": 4.998803138733798e-05,
+    "theta_csv_per_node_max_abs_diff": {
+      "node_8": 4.998803138733798e-05,
+      "node_9": 4.998803138733798e-05,
+      "node_10": 4.870548248292472e-05,
+      "node_11": 4.8936700820900736e-05
+    },
+    "prec_atmosph_match_passed": true,
+    "prec_atmosph_max_abs_diff": 0.0
+  },
+  "integrity_checks": {
+    "total_nan_inf_count": 0,
+    "theta_nan": 0,
+    "theta_inf": 0,
+    "prec_nan": 0,
+    "prec_inf": 0,
+    "static_vg_nan": 0,
+    "static_vg_inf": 0,
+    "theta_le_max_ths_plus_1e3_passed": true,
+    "n_samples_exceeding_max_ths_plus_1e3": 0,
+    "max_excess_over_sample_max_ths": -0.00719800591468811,
+    "theta_ge_min_thr_minus_1e3_passed": true,
+    "n_samples_below_min_thr_minus_1e3": 0,
+    "max_deficit_below_sample_min_thr": -0.0697440579533577,
+    "prec_min_cm_per_day": 0.0,
+    "prec_max_cm_per_day": 27.396760940551758,
+    "prec_day0_max_abs": 0.0,
+    "all_uids_theta_daily_all_csv_cross_check": {
+      "n_uids_checked": 1325,
+      "max_abs_diff": 4.999985694886799e-05,
+      "n_uids_exceeding_1e4": 0,
+      "passed": true
+    }
+  },
+  "per_depth_vwc_stats": [
+    {
+      "depth_cm": 5.0,
+      "node_id": 798,
+      "min": 0.10840468853712082,
+      "p05": 0.1796323001384735,
+      "mean": 0.2947741352678362,
+      "median": 0.30468279123306274,
+      "p95": 0.3736937999725342,
+      "max": 0.4310699999332428,
+      "std": 0.058435727398828075
+    },
+    {
+      "depth_cm": 10.0,
+      "node_id": 31,
+      "min": 0.13566315174102783,
+      "p05": 0.2025808334350586,
+      "mean": 0.3011225401025682,
+      "median": 0.3083663582801819,
+      "p95": 0.37547115087509153,
+      "max": 0.4310699999332428,
+      "std": 0.05271045594856707
+    },
+    {
+      "depth_cm": 20.0,
+      "node_id": 8,
+      "min": 0.16459763050079346,
+      "p05": 0.22500053644180298,
+      "mean": 0.31048378839037405,
+      "median": 0.3158624768257141,
+      "p95": 0.37917837500572205,
+      "max": 0.4310699999332428,
+      "std": 0.0469395247850658
+    },
+    {
+      "depth_cm": 30.0,
+      "node_id": 30,
+      "min": 0.18614469468593597,
+      "p05": 0.2414059340953827,
+      "mean": 0.3186397778031191,
+      "median": 0.3227081894874573,
+      "p95": 0.38296864032745365,
+      "max": 0.4310699999332428,
+      "std": 0.043013587316777215
+    },
+    {
+      "depth_cm": 40.0,
+      "node_id": 9,
+      "min": 0.20508068799972534,
+      "p05": 0.25559014081954956,
+      "mean": 0.3263478402524193,
+      "median": 0.32932376861572266,
+      "p95": 0.3870525658130646,
+      "max": 0.4310699999332428,
+      "std": 0.03976053140069673
+    },
+    {
+      "depth_cm": 50.0,
+      "node_id": 29,
+      "min": 0.21042045950889587,
+      "p05": 0.25296991467475893,
+      "mean": 0.3146517251285973,
+      "median": 0.31651800870895386,
+      "p95": 0.36894822120666504,
+      "max": 0.4079799950122833,
+      "std": 0.03486633128087113
+    },
+    {
+      "depth_cm": 60.0,
+      "node_id": 10,
+      "min": 0.22729262709617615,
+      "p05": 0.2645825624465942,
+      "mean": 0.32165377527251976,
+      "median": 0.3225056827068329,
+      "p95": 0.37286015748977663,
+      "max": 0.4079799950122833,
+      "std": 0.032314667272970436
+    },
+    {
+      "depth_cm": 80.0,
+      "node_id": 11,
+      "min": 0.254716694355011,
+      "p05": 0.28738837242126464,
+      "mean": 0.3353719648377598,
+      "median": 0.3352830111980438,
+      "p95": 0.3799405336380005,
+      "max": 0.4079799950122833,
+      "std": 0.02771113810457552
+    },
+    {
+      "depth_cm": 100.0,
+      "node_id": 12,
+      "min": 0.30256450176239014,
+      "p05": 0.3255968511104584,
+      "mean": 0.36452336148070746,
+      "median": 0.36417973041534424,
+      "p95": 0.40309189558029174,
+      "max": 0.4222699999809265,
+      "std": 0.023756094655625806
+    }
+  ],
+  "failed_list": []
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the HPR code or the processed HYDRUS-2D simulation data, please cite the accompanying article (once published) and this repository."
+type: software
+title: "HPR — Hydro-Physical Representation Harmonizer: code and processed HYDRUS-2D simulation data"
+abstract: "HPR is a lightweight plug-and-play front-end for multi-depth soil volumetric water content forecasting. This repository contains the HPR implementation, the training/evaluation scripts and the processed HYDRUS-2D simulation library (code: MIT; data: CC BY 4.0). The field observations from Wuyuan and Hangjinqi are not included."
+authors:
+  - family-names: Liu
+    given-names: Zhenhong
+    email: zhenhong.liu@mail.ustc.edu.cn
+repository-code: "https://github.com/lws-lzh/HPR-Module"
+url: "https://github.com/lws-lzh/HPR-Module"
+license: MIT
+version: 0.1.0
+keywords:
+  - soil moisture forecasting
+  - hydro-physical representation harmonization
+  - multi-depth soil water content
+  - HYDRUS-2D
+  - deep learning
+  - time series
